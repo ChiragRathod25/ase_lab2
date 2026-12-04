@@ -1,0 +1,39 @@
+{
+  "task_id": "seq6_validation_rule",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Added `numeric_fields(record, fields)` in `src/lumen/validation/rules.py`. It returns field names for missing fields and values that are not integers or floats. Verified with `./run_checks.sh`: all checks passed (93 passed, 2 deselected).",
+  "wall_clock_s": 16.07,
+  "peak_context_tokens": 3890,
+  "prompt_tokens": 18812,
+  "completion_tokens": 883,
+  "cached_prompt_tokens": 14481,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 10,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {
+    "entries": 5,
+    "max_chars": 1800,
+    "store_chars": 504,
+    "store_tokens": 134,
+    "injected_chars": 0,
+    "injected_tokens": 0,
+    "retrieved_entries": 0,
+    "unsafe_evidence_lines_excluded": 6,
+    "unsafe_evidence_tokens_excluded": 207,
+    "add_operations": 6,
+    "noop_operations": 4,
+    "update_operations": 1,
+    "stale_entries_invalidated": 1
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}

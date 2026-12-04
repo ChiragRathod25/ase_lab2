@@ -1,0 +1,36 @@
+{
+  "task_id": "seq2_empty_input",
+  "steps": 11,
+  "stop_reason": "submitted",
+  "submitted": "Updated `scale_value` to skip records that lack the configured field while continuing to scale records that have it. Added a unit test covering mixed records. Verified with `pytest tests/unit/test_scale_value.py -q` and `./run_checks.sh`; all checks passed.",
+  "wall_clock_s": 72.6,
+  "peak_context_tokens": 7062,
+  "prompt_tokens": 54934,
+  "completion_tokens": 1491,
+  "cached_prompt_tokens": 47192,
+  "calls": 11,
+  "cache_hits": 0,
+  "tool_calls": 18,
+  "tool_errors": 1,
+  "policy_stats": {},
+  "memory_stats": {
+    "entries": 5,
+    "max_chars": 1800,
+    "store_chars": 455,
+    "store_tokens": 121,
+    "injected_chars": 181,
+    "injected_tokens": 45,
+    "retrieved_entries": 2,
+    "unsafe_evidence_lines_excluded": 2,
+    "unsafe_evidence_tokens_excluded": 69,
+    "add_operations": 5
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}

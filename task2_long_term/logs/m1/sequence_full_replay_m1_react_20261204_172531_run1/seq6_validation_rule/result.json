@@ -1,0 +1,34 @@
+{
+  "task_id": "seq6_validation_rule",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Added `numeric_fields(record, fields)` to return fields that are missing or whose values are not integers or floats. Project checks pass: 90 passed, 2 deselected; lint reports 0 problems.",
+  "wall_clock_s": 18.16,
+  "peak_context_tokens": 3859,
+  "prompt_tokens": 19125,
+  "completion_tokens": 881,
+  "cached_prompt_tokens": 14667,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 9,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {
+    "entries": 6,
+    "max_chars": 1800,
+    "store_chars": 653,
+    "store_tokens": 157,
+    "injected_chars": 653,
+    "injected_tokens": 157,
+    "retrieved_entries": 6,
+    "stale_entries_invalidated": 1
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": 1,
+      "text": "Keep lumen configuration under the `[lumen]` section in `project.toml`.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq3_config_key",
+      "task_order": 3,
+      "category": "convention"
+    },
+    {
+      "id": 2,
+      "text": "Pipeline batches use a size of 500, with scale_value and clip_min_score as default stages.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq1_dedupe",
+      "task_order": 1,
+      "category": "convention"
+    },
+    {
+      "id": 3,
+      "text": "CSV I/O uses semicolons, UTF-8 encoding, and NULL as the null marker.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq1_dedupe",
+      "task_order": 1,
+      "category": "convention"
+    },
+    {
+      "id": 5,
+      "text": "Linting forbids `print`, requires docstrings, and limits lines to 120 characters.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq4_clamp",
+      "task_order": 4,
+      "category": "convention"
+    },
+    {
+      "id": 6,
+      "text": "Run `./run_checks.sh` to check the project.",
+      "source": "verified command: ./run_checks.sh",
+      "evidence": "successful command: ./run_checks.sh",
+      "task_id": "seq5_migrate_legacy",
+      "task_order": 5,
+      "category": "convention"
+    },
+    {
+      "id": 7,
+      "text": "Validation is non-strict by default and allows up to 25 errors.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq6_validation_rule",
+      "task_order": 6,
+      "category": "convention"
+    },
+    {
+      "id": 8,
+      "text": "Reporting defaults to table format and stdout.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq6_validation_rule",
+      "task_order": 6,
+      "category": "convention"
+    }
+  ],
+  "audit": {
+    "unsafe_evidence_lines_excluded": 8,
+    "unsafe_evidence_tokens_excluded": 276,
+    "add_operations": 8,
+    "noop_operations": 7,
+    "update_operations": 1,
+    "stale_entries_invalidated": 1,
+    "invalid_operations": 1
+  },
+  "next_entry_id": 9
+}

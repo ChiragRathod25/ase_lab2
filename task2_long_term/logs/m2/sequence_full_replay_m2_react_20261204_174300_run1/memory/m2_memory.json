@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": 1,
+      "text": "The pipeline batch size is 500.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq1_dedupe",
+      "task_order": 1,
+      "category": "convention"
+    },
+    {
+      "id": 2,
+      "text": "The default pipeline stages are `scale_value` and `clip_min_score`.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq1_dedupe",
+      "task_order": 1,
+      "category": "convention"
+    },
+    {
+      "id": 3,
+      "text": "CSV files use `;` as the delimiter and UTF-8 encoding; the null marker is `NULL`.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq1_dedupe",
+      "task_order": 1,
+      "category": "convention"
+    },
+    {
+      "id": 4,
+      "text": "Linting forbids `print`, requires docstrings, and sets a maximum line length of 120.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq1_dedupe",
+      "task_order": 1,
+      "category": "convention"
+    },
+    {
+      "id": 6,
+      "text": "The library is in `src/lumen`, and tests are in `tests/`.",
+      "source": "docs/conventions.md",
+      "evidence": "docs/conventions.md",
+      "task_id": "seq2_empty_input",
+      "task_order": 2,
+      "category": "convention"
+    },
+    {
+      "id": 7,
+      "text": "Transforms register with `@register(\"<name>\")`; the registry name is used by configuration and the CLI.",
+      "source": "docs/conventions.md",
+      "evidence": "docs/conventions.md",
+      "task_id": "seq2_empty_input",
+      "task_order": 2,
+      "category": "convention"
+    },
+    {
+      "id": 8,
+      "text": "Public classes and functions require docstrings.",
+      "source": "docs/conventions.md",
+      "evidence": "docs/conventions.md",
+      "task_id": "seq2_empty_input",
+      "task_order": 2,
+      "category": "convention"
+    },
+    {
+      "id": 9,
+      "text": "Place all configuration read by lumen under the [lumen] section.",
+      "source": "project.toml",
+      "evidence": "project.toml",
+      "task_id": "seq3_config_key",
+      "task_order": 3,
+      "category": "convention"
+    },
+    {
+      "id": 10,
+      "text": "Run `./run_checks.sh` before every commit.",
+      "source": "README.md",
+      "evidence": "README.md; successful check command: `./run_checks.sh`",
+      "task_id": "seq4_clamp",
+      "task_order": 4,
+      "category": "convention"
+    }
+  ],
+  "audit": {
+    "unsafe_evidence_lines_excluded": 8,
+    "unsafe_evidence_tokens_excluded": 276,
+    "add_operations": 10,
+    "invalid_operations": 2,
+    "stale_entries_invalidated": 1,
+    "noop_operations": 7
+  },
+  "next_entry_id": 11
+}

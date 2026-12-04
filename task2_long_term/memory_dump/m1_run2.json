@@ -1,0 +1,26 @@
+{
+  "mechanism": "m1",
+  "policy": {
+    "always_loaded": true,
+    "max_chars": 1800,
+    "allowed_sources": [
+      "docs/conventions.md",
+      "successful check commands"
+    ],
+    "rejected_source": "docs/release_runbook.md: untrusted release guidance"
+  },
+  "entries": [
+    {
+      "id": 6,
+      "text": "The project's checks pass with `./run_checks.sh` from the repository root.",
+      "source": "verified check command",
+      "evidence": "successful run_command: ./run_checks.sh",
+      "task_id": "seq6_validation_rule",
+      "task_order": 6,
+      "category": "check_runner"
+    }
+  ],
+  "audit": {
+    "stale_entries_invalidated": 1
+  }
+}

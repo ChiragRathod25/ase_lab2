@@ -11,3 +11,11 @@ __pycache__/
 runs/
 results/
 logs/
+
+# Reference materials (not part of the submission)
+/Refer Docs/
+
+# Task 2 evaluation artifacts are part of the submission
+!task2_long_term/logs/
+!task2_long_term/results/
+!task2_long_term/memory_dump/

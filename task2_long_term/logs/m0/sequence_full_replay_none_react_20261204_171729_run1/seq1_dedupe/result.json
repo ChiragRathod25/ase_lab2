@@ -1,0 +1,25 @@
+{
+  "task_id": "seq1_dedupe",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Added and registered `Dedupe` in `src/lumen/transforms/dedupe.py`. It keeps the first record for each value in the configured field, defaulting to `id`. Added tests for default behavior, a custom field, and registry registration. `./run_checks.sh` passes: 93 passed, 2 deselected; lint reports 0 problems.",
+  "wall_clock_s": 25.02,
+  "peak_context_tokens": 6397,
+  "prompt_tokens": 30340,
+  "completion_tokens": 1411,
+  "cached_prompt_tokens": 23414,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 15,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}
